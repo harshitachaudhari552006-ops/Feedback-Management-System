@@ -1,0 +1,19 @@
+# Build artifacts
+target/
+bin/
+*.class
+
+# IDE files
+.settings/
+.project
+.classpath
+.vscode/
+.idea/
+*.iml
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Dependencies (optional to exclude if you want to keep them in repo)
+# lib/
